@@ -1,32 +1,33 @@
 
+
+```xml
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
          https://maven.apache.org/xsd/maven-4.0.0.xsd">
 
-         <distributionManagement>
-    <repository>
-        <id>nexus-releases</id>
-        <url>http://3.110.51.90 :8081/repository/maven-releases/</url>
-    </repository>
-
-    <snapshotRepository>
-        <id>nexus-snapshots</id>
-        <url>http://3.110.51.90 :8081/repository/maven-snapshots/</url>
-    </snapshotRepository>
-</distributionManagement>
-         
-
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.demo</groupId>
     <artifactId>student-app</artifactId>
- 
     <version>1.0-SNAPSHOT</version>
+
     <properties>
         <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
+
+    <distributionManagement>
+        <repository>
+            <id>nexus-releases</id>
+            <url>http://172.31.4.227:8081/repository/maven-releases/</url>
+        </repository>
+
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <url>http://172.31.4.227:8081/repository/maven-snapshots/</url>
+        </snapshotRepository>
+    </distributionManagement>
 
     <build>
         <plugins>
@@ -42,3 +43,5 @@
     </build>
 
 </project>
+```
+
