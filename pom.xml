@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -20,7 +21,6 @@
             <id>nexus-releases</id>
             <url>http://172.31.4.227:8081/repository/maven-releases/</url>
         </repository>
-
         <snapshotRepository>
             <id>nexus-snapshots</id>
             <url>http://172.31.4.227:8081/repository/maven-snapshots/</url>
@@ -37,8 +37,20 @@
                     <release>21</release>
                 </configuration>
             </plugin>
+
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-jar-plugin</artifactId>
+                <version>3.4.2</version>
+                <configuration>
+                    <archive>
+                        <manifest>
+                            <mainClass>App</mainClass>
+                        </manifest>
+                    </archive>
+                </configuration>
+            </plugin>
         </plugins>
     </build>
 
 </project>
-
